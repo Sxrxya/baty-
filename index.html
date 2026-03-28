@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glamour Studio — Premium Beauty & Bridal Academy</title>
+  <meta name="description" content="Glamour Studio — Where Beauty Meets Art. Premium bridal makeup, professional beauty courses, and luxury beauty services. Book your appointment today.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <a href="#hero" class="navbar-logo">Glamour <span>Studio</span></a>
+    <div class="navbar-menu" id="navbarMenu">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#academy">Academy</a>
+      <a href="#contact">Contact</a>
+      <a href="#application" class="navbar-cta">Book Now</a>
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-overlay" id="mobileOverlay"></div>
+<div class="mobile-drawer" id="mobileDrawer">
+  <a href="#about" class="mobile-nav-link">About</a>
+  <a href="#services" class="mobile-nav-link">Services</a>
+  <a href="#portfolio" class="mobile-nav-link">Portfolio</a>
+  <a href="#mehendi" class="mobile-nav-link">Mehendi</a>
+  <a href="#testimonials" class="mobile-nav-link">Testimonials</a>
+  <a href="#academy" class="mobile-nav-link">Academy</a>
+  <a href="#contact" class="mobile-nav-link">Contact</a>
+  <a href="#application" class="btn btn-primary mobile-nav-link">Book Now</a>
+</div>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+    <div class="hero-badge">Premium Beauty Academy</div>
+    <h1 class="hero-title">Glamour <span>Studio</span></h1>
+    <p class="hero-tagline">"Where Beauty Meets Art"</p>
+    <div class="hero-buttons">
+      <a href="#application" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Book Appointment</a>
+      <a href="#academy" class="btn btn-outline"><i class="fas fa-graduation-cap"></i> Explore Courses</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="section about" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-image-wrapper" data-aos="fade-right">
+        <div class="about-image-frame">
+          <img src="images/owner.webp" alt="Glamour Studio Founder" loading="lazy">
+        </div>
+        <div class="about-decorative"></div>
+      </div>
+      <div class="about-content" data-aos="fade-left">
+        <span class="section-subtitle">Our Story</span>
+        <h2>Crafting Beauty with Passion &amp; Precision</h2>
+        <p>Founded over a decade ago, Glamour Studio has been the trusted name for brides, celebrities, and beauty enthusiasts. Our expert team blends traditional artistry with international techniques to create looks that are uniquely yours.</p>
+        <p>We believe every face tells a story — and we're here to make it a beautiful one. From bridal makeovers to professional beauty training, we deliver nothing short of perfection.</p>
+        <div class="about-tags">
+          <span class="about-tag"><i class="fas fa-award"></i> Certified Professionals</span>
+          <span class="about-tag"><i class="fas fa-gem"></i> Premium Products</span>
+          <span class="about-tag"><i class="fas fa-heart"></i> Personalized Care</span>
+          <span class="about-tag"><i class="fas fa-star"></i> Award Winning</span>
+        </div>
+      </div>
+    </div>
+    <div class="stats-grid" data-aos="fade-up">
+      <div class="stat-item"><div class="stat-icon"><i class="fas fa-smile"></i></div><div class="stat-number" data-target="500">0</div><div class="stat-label">Happy Clients</div></div>
+      <div class="stat-item"><div class="stat-icon"><i class="fas fa-calendar-alt"></i></div><div class="stat-number" data-target="10">0</div><div class="stat-label">Years Experience</div></div>
+      <div class="stat-item"><div class="stat-icon"><i class="fas fa-book-open"></i></div><div class="stat-number" data-target="50">0</div><div class="stat-label">Courses Completed</div></div>
+      <div class="stat-item"><div class="stat-icon"><i class="fas fa-ring"></i></div><div class="stat-number" data-target="200">0</div><div class="stat-label">Bridal Makeovers</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section class="section services" id="services">
+  <div class="services-parallax-bg"></div>
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-subtitle">What We Offer</span>
+      <h2 class="section-title">Our Premium Services</h2>
+      <p class="section-desc">From bridal transformations to everyday glam, discover our curated range of beauty services.</p>
+      <div class="section-divider"></div>
+    </div>
+    <div class="services-grid">
+      <div class="service-card" data-aos="fade-up" data-aos-delay="0"><div class="service-card-icon"><i class="fas fa-crown"></i></div><h3>Bridal Makeup</h3><p>Stunning bridal looks with flawless HD finish for your perfect day.</p></div>
+      <div class="service-card" data-aos="fade-up" data-aos-delay="50"><div class="service-card-icon"><i class="fas fa-glass-cheers"></i></div><h3>Party Makeup</h3><p>Glamorous looks for any celebration — bold, beautiful, and camera-ready.</p></div>
+      <div class="service-card" data-aos="fade-up" data-aos-delay="100"><div class="service-card-icon"><i class="fas fa-ring"></i></div><h3>Engagement Makeup</h3><p>Radiant, romantic looks that capture the spirit of your engagement day.</p></div>
+      <div class="service-card" data-aos="fade-up" data-aos-delay="150"><div class="service-card-icon"><i class="fas fa-spray-can"></i></div><h3>Airbrush Makeup</h3><p>Flawless, long-lasting airbrush finish for a porcelain-perfect complexion.</p></div>
+      <div class="service-card" data-aos="fade-up" data-aos-delay="200"><div class="service-card-icon"><i class="fas fa-camera"></i></div><h3>HD Makeup</h3><p>Ultra-high-definition makeup that looks stunning in every photograph.</p></div>
+      <div class="service-card" data-aos="fade-up" data-aos-delay="250"><div class="service-card-icon"><i class="fas fa-leaf"></i></div><h3>Natural / Organic Makeup</h3><p>Gentle, organic products for a naturally radiant and skin-friendly look.</p></div>
+      <div class="service-card" data-aos="fade-up" data-aos-delay="300"><div class="service-card-icon"><i class="fas fa-tshirt"></i></div><h3>Saree Draping</h3><p>Expert draping in Nivi, Bengali, Gujarati, and Maharashtrian styles.</p></div>
+      <div class="service-card" data-aos="fade-up" data-aos-delay="350"><div class="service-card-icon"><i class="fas fa-wind"></i></div><h3>Hair Styling</h3><p>Elegant curls, updos, braids, and bridal buns by expert stylists.</p></div>
+      <div class="service-card" data-aos="fade-up" data-aos-delay="400"><div class="service-card-icon"><i class="fas fa-hand-sparkles"></i></div><h3>Mehendi / Henna Design</h3><p>Intricate bridal and modern mehendi designs for every occasion.</p></div>
+      <div class="service-card" data-aos="fade-up" data-aos-delay="450"><div class="service-card-icon"><i class="fas fa-eye"></i></div><h3>Eyebrow Threading &amp; Shaping</h3><p>Precision threading and shaping for perfectly defined brows.</p></div>
+      <div class="service-card" data-aos="fade-up" data-aos-delay="500"><div class="service-card-icon"><i class="fas fa-spa"></i></div><h3>Facials &amp; Skin Treatments</h3><p>Rejuvenating facials and advanced skin treatments for radiant skin.</p></div>
+      <div class="service-card" data-aos="fade-up" data-aos-delay="550"><div class="service-card-icon"><i class="fas fa-palette"></i></div><h3>Nail Art</h3><p>Trendy nail art, extensions, and manicures for flawless fingers.</p></div>
+      <div class="service-card" data-aos="fade-up" data-aos-delay="600"><div class="service-card-icon"><i class="fas fa-magic"></i></div><h3>Waxing &amp; Hair Removal</h3><p>Gentle, professional waxing for silky-smooth skin.</p></div>
+      <div class="service-card" data-aos="fade-up" data-aos-delay="650"><div class="service-card-icon"><i class="fas fa-gem"></i></div><h3>Pre-Bridal Package</h3><p>Complete bridal prep — facials, cleanups, threading, and more.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MAKEUP PORTFOLIO ===== -->
+<section class="section gallery-section" id="portfolio">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-subtitle">Our Work</span>
+      <h2 class="section-title">Makeup Portfolio</h2>
+      <p class="section-desc">Explore our stunning transformations across every style.</p>
+      <div class="section-divider"></div>
+    </div>
+    <div class="gallery-tabs" data-aos="fade-up" id="portfolioTabs">
+      <button class="gallery-tab active" data-filter="all" data-gallery-id="makeupGallery">All</button>
+      <button class="gallery-tab" data-filter="bridal" data-gallery-id="makeupGallery">Bridal</button>
+      <button class="gallery-tab" data-filter="party" data-gallery-id="makeupGallery">Party</button>
+      <button class="gallery-tab" data-filter="engagement" data-gallery-id="makeupGallery">Engagement</button>
+      <button class="gallery-tab" data-filter="editorial" data-gallery-id="makeupGallery">Editorial</button>
+      <button class="gallery-tab" data-filter="natural" data-gallery-id="makeupGallery">Natural Glam</button>
+      <button class="gallery-tab" data-filter="airbrush" data-gallery-id="makeupGallery">Airbrush</button>
+    </div>
+    <div class="gallery-grid" id="makeupGallery">
+      <a href="images/bridal-1.webp" class="gallery-item glightbox" data-gallery="makeup" data-category="bridal" data-glightbox="title: Classic Bridal Look"><img src="images/bridal-1.webp" alt="Classic Bridal"><div class="gallery-overlay"><h4>Classic Bridal</h4><p>Traditional bridal makeup</p></div></a>
+      <a href="images/bridal-1.webp" class="gallery-item glightbox" data-gallery="makeup" data-category="bridal" data-glightbox="title: Royal Bridal Look"><img src="images/bridal-1.webp" alt="Royal Bridal" style="filter:hue-rotate(15deg) saturate(1.1)"><div class="gallery-overlay"><h4>Royal Bridal</h4><p>Regal gold shimmer</p></div></a>
+      <a href="images/party-1.webp" class="gallery-item glightbox" data-gallery="makeup" data-category="party" data-glightbox="title: Glam Night Look"><img src="images/party-1.webp" alt="Glam Night"><div class="gallery-overlay"><h4>Glam Night</h4><p>Smokey &amp; sparkling</p></div></a>
+      <a href="images/party-1.webp" class="gallery-item glightbox" data-gallery="makeup" data-category="party" data-glightbox="title: Cocktail Glam"><img src="images/party-1.webp" alt="Cocktail Glam" style="filter:hue-rotate(-20deg) brightness(1.05)"><div class="gallery-overlay"><h4>Cocktail Glam</h4><p>Bold evening elegance</p></div></a>
+      <a href="images/bridal-1.webp" class="gallery-item glightbox" data-gallery="makeup" data-category="engagement" data-glightbox="title: Engagement Radiance"><img src="images/bridal-1.webp" alt="Engagement Radiance" style="filter:saturate(0.85) brightness(1.08)"><div class="gallery-overlay"><h4>Engagement Radiance</h4><p>Romantic soft glow</p></div></a>
+      <a href="images/party-1.webp" class="gallery-item glightbox" data-gallery="makeup" data-category="editorial" data-glightbox="title: Editorial High Fashion"><img src="images/party-1.webp" alt="Editorial" style="filter:contrast(1.1) hue-rotate(30deg)"><div class="gallery-overlay"><h4>High Fashion</h4><p>Editorial photoshoot</p></div></a>
+      <a href="images/owner.webp" class="gallery-item glightbox" data-gallery="makeup" data-category="natural" data-glightbox="title: Natural Glow"><img src="images/owner.webp" alt="Natural Glow"><div class="gallery-overlay"><h4>Natural Glow</h4><p>Minimal &amp; radiant</p></div></a>
+      <a href="images/bridal-1.webp" class="gallery-item glightbox" data-gallery="makeup" data-category="airbrush" data-glightbox="title: Airbrush Perfection"><img src="images/bridal-1.webp" alt="Airbrush" style="filter:brightness(1.1) saturate(0.9)"><div class="gallery-overlay"><h4>Airbrush Perfection</h4><p>Flawless matte finish</p></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MEHENDI GALLERY ===== -->
+<section class="section gallery-section" id="mehendi" style="background:var(--ivory);">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-subtitle">Henna Artistry</span>
+      <h2 class="section-title">Mehendi Designs</h2>
+      <p class="section-desc">From traditional bridal to modern minimalist — art on your palms.</p>
+      <div class="section-divider"></div>
+    </div>
+    <div class="gallery-tabs" data-aos="fade-up" id="mehendiTabs">
+      <button class="gallery-tab active" data-filter="all" data-gallery-id="mehendiGallery">All</button>
+      <button class="gallery-tab" data-filter="bridal-m" data-gallery-id="mehendiGallery">Bridal</button>
+      <button class="gallery-tab" data-filter="arabic" data-gallery-id="mehendiGallery">Arabic</button>
+      <button class="gallery-tab" data-filter="indo-arabic" data-gallery-id="mehendiGallery">Indo-Arabic</button>
+      <button class="gallery-tab" data-filter="rajasthani" data-gallery-id="mehendiGallery">Rajasthani</button>
+      <button class="gallery-tab" data-filter="modern-m" data-gallery-id="mehendiGallery">Modern</button>
+      <button class="gallery-tab" data-filter="finger" data-gallery-id="mehendiGallery">Finger</button>
+    </div>
+    <div class="gallery-grid" id="mehendiGallery">
+      <a href="images/mehendi-1.webp" class="gallery-item glightbox" data-gallery="mehendi" data-category="bridal-m" data-glightbox="title: Full Bridal Mehendi"><img src="images/mehendi-1.webp" alt="Bridal Mehendi"><div class="gallery-overlay"><h4>Full Bridal Mehendi</h4><p>Hands &amp; feet coverage</p></div></a>
+      <a href="images/mehendi-1.webp" class="gallery-item glightbox" data-gallery="mehendi" data-category="arabic" data-glightbox="title: Arabic Floral"><img src="images/mehendi-1.webp" alt="Arabic" style="filter:hue-rotate(10deg)"><div class="gallery-overlay"><h4>Arabic Floral</h4><p>Flowing vine patterns</p></div></a>
+      <a href="images/mehendi-1.webp" class="gallery-item glightbox" data-gallery="mehendi" data-category="indo-arabic" data-glightbox="title: Indo-Arabic Fusion"><img src="images/mehendi-1.webp" alt="Indo-Arabic" style="filter:saturate(1.2) brightness(0.95)"><div class="gallery-overlay"><h4>Indo-Arabic Fusion</h4><p>Best of both worlds</p></div></a>
+      <a href="images/mehendi-1.webp" class="gallery-item glightbox" data-gallery="mehendi" data-category="rajasthani" data-glightbox="title: Rajasthani Traditional"><img src="images/mehendi-1.webp" alt="Rajasthani" style="filter:contrast(1.1) hue-rotate(-10deg)"><div class="gallery-overlay"><h4>Rajasthani</h4><p>Royal traditional art</p></div></a>
+      <a href="images/mehendi-1.webp" class="gallery-item glightbox" data-gallery="mehendi" data-category="modern-m" data-glightbox="title: Modern Minimalist"><img src="images/mehendi-1.webp" alt="Modern" style="filter:brightness(1.1) saturate(0.7)"><div class="gallery-overlay"><h4>Modern Minimalist</h4><p>Chic &amp; trendy</p></div></a>
+      <a href="images/mehendi-1.webp" class="gallery-item glightbox" data-gallery="mehendi" data-category="finger" data-glightbox="title: Finger Mehendi"><img src="images/mehendi-1.webp" alt="Finger Mehendi" style="filter:hue-rotate(20deg) saturate(1.1)"><div class="gallery-overlay"><h4>Finger Mehendi</h4><p>Delicate designs</p></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DRESS & DRAPING ===== -->
+<section class="section gallery-section" id="draping">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-subtitle">Style &amp; Elegance</span>
+      <h2 class="section-title">Dress &amp; Draping Designs</h2>
+      <p class="section-desc">Perfect draping and styling for every occasion and regional tradition.</p>
+      <div class="section-divider"></div>
+    </div>
+    <div class="gallery-grid">
+      <a href="images/bridal-1.webp" class="gallery-item glightbox" data-gallery="draping" data-aos="fade-up" data-glightbox="title: Bridal Lehenga Draping"><img src="images/bridal-1.webp" alt="Bridal Lehenga"><div class="gallery-overlay"><h4>Bridal Lehenga</h4><p>Royal draping style</p></div></a>
+      <a href="images/owner.webp" class="gallery-item glightbox" data-gallery="draping" data-aos="fade-up" data-aos-delay="100" data-glightbox="title: Nivi Style Saree"><img src="images/owner.webp" alt="Nivi Saree"><div class="gallery-overlay"><h4>Nivi Style Saree</h4><p>Classic South Indian</p></div></a>
+      <a href="images/party-1.webp" class="gallery-item glightbox" data-gallery="draping" data-aos="fade-up" data-aos-delay="200" data-glightbox="title: Bengali Draping"><img src="images/party-1.webp" alt="Bengali Draping" style="filter:hue-rotate(120deg) saturate(0.8)"><div class="gallery-overlay"><h4>Bengali Draping</h4><p>Traditional elegance</p></div></a>
+      <a href="images/bridal-1.webp" class="gallery-item glightbox" data-gallery="draping" data-aos="fade-up" data-aos-delay="300" data-glightbox="title: Indo-Western Styling"><img src="images/bridal-1.webp" alt="Indo-Western" style="filter:hue-rotate(200deg) saturate(0.9)"><div class="gallery-overlay"><h4>Indo-Western</h4><p>Modern fusion style</p></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== HAIR STYLING ===== -->
+<section class="section gallery-section" id="hairstyling" style="background:var(--ivory);">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-subtitle">Hair Artistry</span>
+      <h2 class="section-title">Hair Styling Gallery</h2>
+      <p class="section-desc">From bridal buns to romantic curls — hair magic by our experts.</p>
+      <div class="section-divider"></div>
+    </div>
+    <div class="gallery-grid">
+      <a href="images/party-1.webp" class="gallery-item glightbox" data-gallery="hair" data-aos="fade-up" data-glightbox="title: Bridal Bun"><img src="images/party-1.webp" alt="Bridal Bun" style="filter:hue-rotate(200deg) saturate(0.7) brightness(1.1)"><div class="gallery-overlay"><h4>Bridal Bun</h4><p>Elegant floral bun</p></div></a>
+      <a href="images/owner.webp" class="gallery-item glightbox" data-gallery="hair" data-aos="fade-up" data-aos-delay="100" data-glightbox="title: Waterfall Braid"><img src="images/owner.webp" alt="Waterfall Braid" style="filter:hue-rotate(30deg)"><div class="gallery-overlay"><h4>Waterfall Braid</h4><p>Romantic cascading braid</p></div></a>
+      <a href="images/bridal-1.webp" class="gallery-item glightbox" data-gallery="hair" data-aos="fade-up" data-aos-delay="200" data-glightbox="title: Open Curls"><img src="images/bridal-1.webp" alt="Open Curls" style="filter:brightness(1.1)"><div class="gallery-overlay"><h4>Open Curls</h4><p>Soft voluminous curls</p></div></a>
+      <a href="images/party-1.webp" class="gallery-item glightbox" data-gallery="hair" data-aos="fade-up" data-aos-delay="300" data-glightbox="title: Half-Up Half-Down"><img src="images/party-1.webp" alt="Half-Up" style="filter:saturate(1.2) hue-rotate(-30deg)"><div class="gallery-overlay"><h4>Half-Up Half-Down</h4><p>Versatile &amp; chic</p></div></a>
+      <a href="images/owner.webp" class="gallery-item glightbox" data-gallery="hair" data-aos="fade-up" data-aos-delay="400" data-glightbox="title: French Twist"><img src="images/owner.webp" alt="French Twist" style="filter:hue-rotate(60deg) saturate(0.9)"><div class="gallery-overlay"><h4>French Twist</h4><p>Sophisticated classic</p></div></a>
+      <a href="images/bridal-1.webp" class="gallery-item glightbox" data-gallery="hair" data-aos="fade-up" data-aos-delay="500" data-glightbox="title: Messy Bun"><img src="images/bridal-1.webp" alt="Messy Bun" style="filter:hue-rotate(330deg) brightness(1.05)"><div class="gallery-overlay"><h4>Messy Bun</h4><p>Effortless elegance</p></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="section testimonials" id="testimonials">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-subtitle">Client Love</span>
+      <h2 class="section-title">What Our Clients Say</h2>
+      <p class="section-desc">Heartfelt words from brides and beauty lovers we've had the joy of serving.</p>
+      <div class="section-divider"></div>
+    </div>
+    <div class="swiper testimonial-swiper" data-aos="fade-up">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"><div class="testimonial-card">
+          <div class="testimonial-quote">&ldquo;</div>
+          <p class="testimonial-text">Glamour Studio made me feel like a queen on my wedding day. The bridal makeup was absolutely flawless — it lasted the entire event without a single touchup!</p>
+          <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <div class="testimonial-avatar-placeholder"><i class="fas fa-user"></i></div>
+          <h4 class="testimonial-name">Priya Sharma</h4>
+          <p class="testimonial-event">Wedding Bride</p>
+        </div></div>
+        <div class="swiper-slide"><div class="testimonial-card">
+          <div class="testimonial-quote">&ldquo;</div>
+          <p class="testimonial-text">I enrolled in the Professional Makeup Course and it transformed my career. The trainers are exceptionally skilled and the hands-on experience was invaluable.</p>
+          <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <div class="testimonial-avatar-placeholder"><i class="fas fa-user"></i></div>
+          <h4 class="testimonial-name">Ananya Patel</h4>
+          <p class="testimonial-event">Course Student</p>
+        </div></div>
+        <div class="swiper-slide"><div class="testimonial-card">
+          <div class="testimonial-quote">&ldquo;</div>
+          <p class="testimonial-text">The mehendi designs were breathtaking! Every guest complimented the intricate patterns. Truly the best henna artist I've ever worked with.</p>
+          <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+          <div class="testimonial-avatar-placeholder"><i class="fas fa-user"></i></div>
+          <h4 class="testimonial-name">Ritu Mehta</h4>
+          <p class="testimonial-event">Engagement Ceremony</p>
+        </div></div>
+        <div class="swiper-slide"><div class="testimonial-card">
+          <div class="testimonial-quote">&ldquo;</div>
+          <p class="testimonial-text">My daughter's reception look was stunning. The team understood exactly what we wanted and delivered beyond our expectations. Absolutely recommend!</p>
+          <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <div class="testimonial-avatar-placeholder"><i class="fas fa-user"></i></div>
+          <h4 class="testimonial-name">Sunita Kapoor</h4>
+          <p class="testimonial-event">Reception</p>
+        </div></div>
+        <div class="swiper-slide"><div class="testimonial-card">
+          <div class="testimonial-quote">&ldquo;</div>
+          <p class="testimonial-text">Best pre-bridal package in the city! My skin was glowing by the wedding day. The facial treatments and makeup consultation were top-notch.</p>
+          <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <div class="testimonial-avatar-placeholder"><i class="fas fa-user"></i></div>
+          <h4 class="testimonial-name">Kavya Reddy</h4>
+          <p class="testimonial-event">Pre-Bridal Package</p>
+        </div></div>
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== HAPPY CLIENTS ===== -->
+<section class="section happy-clients" id="clients">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-subtitle">Transformations</span>
+      <h2 class="section-title">Our Happy Clients</h2>
+      <p class="section-desc">Beautiful transformations across weddings, engagements, birthdays, and more.</p>
+      <div class="section-divider"></div>
+    </div>
+    <div class="clients-grid">
+      <div class="client-card" data-aos="fade-up"><img src="images/bridal-1.webp" alt="Meera Wedding"><div class="client-card-caption"><h4>Meera's Wedding Day</h4><p><i class="fas fa-heart"></i> Wedding</p></div></div>
+      <div class="client-card" data-aos="fade-up" data-aos-delay="100"><img src="images/party-1.webp" alt="Sneha Engagement"><div class="client-card-caption"><h4>Sneha's Engagement</h4><p><i class="fas fa-ring"></i> Engagement</p></div></div>
+      <div class="client-card" data-aos="fade-up" data-aos-delay="200"><img src="images/owner.webp" alt="Nisha Birthday"><div class="client-card-caption"><h4>Nisha's Birthday Glam</h4><p><i class="fas fa-birthday-cake"></i> Birthday</p></div></div>
+      <div class="client-card" data-aos="fade-up" data-aos-delay="300"><img src="images/bridal-1.webp" alt="Deepa Reception" style="filter:hue-rotate(20deg) saturate(0.9)"><div class="client-card-caption"><h4>Deepa's Reception</h4><p><i class="fas fa-glass-cheers"></i> Reception</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ACADEMY ===== -->
+<section class="section academy" id="academy">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-subtitle">Learn &amp; Grow</span>
+      <h2 class="section-title">Beauty Academy</h2>
+      <p class="section-desc">Launch your career in beauty with our industry-certified courses taught by experts.</p>
+      <div class="section-divider"></div>
+    </div>
+    <div class="academy-banner" data-aos="fade-up">
+      <h3><i class="fas fa-graduation-cap"></i> Enroll Today — Limited Seats Available!</h3>
+    </div>
+    <div class="courses-grid">
+      <div class="course-card" data-aos="fade-up" data-aos-delay="0"><div class="course-card-header"><h3>Basic Makeup Course</h3></div><div class="course-card-body"><div class="course-badge"><i class="fas fa-certificate"></i> Certificate Included</div><div class="course-meta"><div class="course-meta-item"><i class="fas fa-clock"></i> 1 Month</div><div class="course-meta-item"><i class="fas fa-rupee-sign"></i> 15,000</div></div><p style="font-size:.88rem;color:var(--text-light);margin-bottom:15px;">Learn fundamentals of makeup — skin prep, base, contouring, and eye makeup basics.</p><a href="#application" class="btn btn-gold-outline">Apply Now</a></div></div>
+      <div class="course-card" data-aos="fade-up" data-aos-delay="100"><div class="course-card-header"><h3>Professional Makeup</h3></div><div class="course-card-body"><div class="course-badge"><i class="fas fa-certificate"></i> Certificate Included</div><div class="course-meta"><div class="course-meta-item"><i class="fas fa-clock"></i> 3 Months</div><div class="course-meta-item"><i class="fas fa-rupee-sign"></i> 35,000</div></div><p style="font-size:.88rem;color:var(--text-light);margin-bottom:15px;">HD, airbrush, editorial looks, client management, and portfolio building.</p><a href="#application" class="btn btn-gold-outline">Apply Now</a></div></div>
+      <div class="course-card" data-aos="fade-up" data-aos-delay="200"><div class="course-card-header"><h3>Bridal Makeup Specialist</h3></div><div class="course-card-body"><div class="course-badge"><i class="fas fa-certificate"></i> Certificate Included</div><div class="course-meta"><div class="course-meta-item"><i class="fas fa-clock"></i> 6 Months</div><div class="course-meta-item"><i class="fas fa-rupee-sign"></i> 60,000</div></div><p style="font-size:.88rem;color:var(--text-light);margin-bottom:15px;">Master bridal transformations — regional styles, saree draping, and complete packages.</p><a href="#application" class="btn btn-gold-outline">Apply Now</a></div></div>
+      <div class="course-card" data-aos="fade-up" data-aos-delay="300"><div class="course-card-header"><h3>Mehendi Art Course</h3></div><div class="course-card-body"><div class="course-badge"><i class="fas fa-certificate"></i> Certificate Included</div><div class="course-meta"><div class="course-meta-item"><i class="fas fa-clock"></i> 2 Months</div><div class="course-meta-item"><i class="fas fa-rupee-sign"></i> 12,000</div></div><p style="font-size:.88rem;color:var(--text-light);margin-bottom:15px;">Arabic, Rajasthani, Indo-Arabic, bridal, and minimalist mehendi designs.</p><a href="#application" class="btn btn-gold-outline">Apply Now</a></div></div>
+      <div class="course-card" data-aos="fade-up" data-aos-delay="400"><div class="course-card-header"><h3>Hair Styling Course</h3></div><div class="course-card-body"><div class="course-badge"><i class="fas fa-certificate"></i> Certificate Included</div><div class="course-meta"><div class="course-meta-item"><i class="fas fa-clock"></i> 2 Months</div><div class="course-meta-item"><i class="fas fa-rupee-sign"></i> 18,000</div></div><p style="font-size:.88rem;color:var(--text-light);margin-bottom:15px;">Bridal buns, braids, curls, updos, and party hairstyles with live practice.</p><a href="#application" class="btn btn-gold-outline">Apply Now</a></div></div>
+      <div class="course-card" data-aos="fade-up" data-aos-delay="500"><div class="course-card-header"><h3>Nail Art Course</h3></div><div class="course-card-body"><div class="course-badge"><i class="fas fa-certificate"></i> Certificate Included</div><div class="course-meta"><div class="course-meta-item"><i class="fas fa-clock"></i> 1 Month</div><div class="course-meta-item"><i class="fas fa-rupee-sign"></i> 10,000</div></div><p style="font-size:.88rem;color:var(--text-light);margin-bottom:15px;">Nail extensions, gel polish, nail art, manicure, pedicure, and salon management.</p><a href="#application" class="btn btn-gold-outline">Apply Now</a></div></div>
+      <div class="course-card" data-aos="fade-up" data-aos-delay="600"><div class="course-card-header"><h3>Complete Beauty Diploma</h3></div><div class="course-card-body"><div class="course-badge"><i class="fas fa-trophy"></i> Diploma Certification</div><div class="course-meta"><div class="course-meta-item"><i class="fas fa-clock"></i> 1 Year</div><div class="course-meta-item"><i class="fas fa-rupee-sign"></i> 1,00,000</div></div><p style="font-size:.88rem;color:var(--text-light);margin-bottom:15px;">All-in-one master program — makeup, hair, mehendi, nails, skin care, and business.</p><a href="#application" class="btn btn-primary">Apply Now</a></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== APPLICATION FORM ===== -->
+<section class="section application-form" id="application">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-subtitle">Get Started</span>
+      <h2 class="section-title">Apply Now</h2>
+      <p class="section-desc">Fill in the form below and our team will get back to you within 24 hours.</p>
+      <div class="section-divider"></div>
+    </div>
+    <div class="form-wrapper" data-aos="fade-up">
+      <form id="applicationForm" novalidate>
+        <div class="form-row">
+          <div class="form-group" id="fg-fullName"><label for="fullName">Full Name *</label><input type="text" id="fullName" placeholder="Enter your full name"><span class="form-error">Please enter your full name.</span></div>
+          <div class="form-group" id="fg-phone"><label for="phone">Phone Number *</label><input type="tel" id="phone" placeholder="Enter your phone number"><span class="form-error">Please enter a valid phone number.</span></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group" id="fg-email"><label for="email">Email Address *</label><input type="email" id="email" placeholder="Enter your email"><span class="form-error">Please enter a valid email address.</span></div>
+          <div class="form-group" id="fg-city"><label for="city">City *</label><input type="text" id="city" placeholder="Your city"><span class="form-error">Please enter your city.</span></div>
+        </div>
+        <div class="form-group" id="fg-course"><label for="course">Course Interested In *</label>
+          <select id="course">
+            <option value="">Select a course</option>
+            <option value="basic">Basic Makeup Course (1 Month)</option>
+            <option value="professional">Professional Makeup Course (3 Months)</option>
+            <option value="bridal-course">Bridal Makeup Specialist (6 Months)</option>
+            <option value="mehendi-course">Mehendi Art Course (2 Months)</option>
+            <option value="hair-course">Hair Styling Course (2 Months)</option>
+            <option value="nail-course">Nail Art Course (1 Month)</option>
+            <option value="diploma">Complete Beauty Diploma (1 Year)</option>
+            <option value="appointment">Book Appointment (Not a Course)</option>
+          </select>
+          <span class="form-error">Please select a course or service.</span>
+        </div>
+        <div class="form-group"><label for="message">Message / Query</label><textarea id="message" rows="4" placeholder="Tell us more about your query..."></textarea></div>
+        <button type="submit" class="btn btn-primary" style="width:100%;padding:16px;font-size:1rem;"><i class="fas fa-paper-plane"></i> Submit Application</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY CHOOSE US ===== -->
+<section class="section why-us" id="why-us">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-subtitle">Our Edge</span>
+      <h2 class="section-title">Why Choose Glamour Studio?</h2>
+      <p class="section-desc">Here's what sets us apart from the rest.</p>
+      <div class="section-divider"></div>
+    </div>
+    <div class="why-us-grid">
+      <div class="why-card" data-aos="fade-up" data-aos-delay="0"><div class="why-card-icon"><i class="fas fa-award"></i></div><div><h3>Certified Trainers</h3><p>Internationally certified beauty professionals with years of industry experience.</p></div></div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="100"><div class="why-card-icon"><i class="fas fa-hands"></i></div><div><h3>Hands-on Practice</h3><p>80% practical training with real clients and live models for real-world readiness.</p></div></div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="200"><div class="why-card-icon"><i class="fas fa-globe"></i></div><div><h3>International Techniques</h3><p>Cutting-edge techniques from global beauty trends and international standards.</p></div></div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="300"><div class="why-card-icon"><i class="fas fa-briefcase"></i></div><div><h3>Job Placement Assistance</h3><p>Dedicated placement cell that helps graduates land positions at top salons.</p></div></div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="400"><div class="why-card-icon"><i class="fas fa-clock"></i></div><div><h3>Flexible Timings</h3><p>Weekday, weekend, or evening batches — we fit around your schedule.</p></div></div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="500"><div class="why-card-icon"><i class="fas fa-user-check"></i></div><div><h3>Personal Attention</h3><p>Small batch sizes ensure every student receives individual mentoring and feedback.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="section contact" id="contact">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-subtitle">Reach Us</span>
+      <h2 class="section-title">Contact &amp; Location</h2>
+      <p class="section-desc">Visit us or get in touch — we'd love to hear from you.</p>
+      <div class="section-divider"></div>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info" data-aos="fade-right">
+        <div class="contact-info-list">
+          <div class="contact-info-item"><div class="contact-info-icon"><i class="fas fa-map-marker-alt"></i></div><div><h4>Studio Address</h4><p>123 Beauty Lane, Bridal Market, Mumbai — 400001, India</p></div></div>
+          <div class="contact-info-item"><div class="contact-info-icon"><i class="fas fa-phone-alt"></i></div><div><h4>Phone</h4><p>+91 98765 43210</p></div></div>
+          <div class="contact-info-item"><div class="contact-info-icon"><i class="fas fa-envelope"></i></div><div><h4>Email</h4><p>hello@glamourstudio.in</p></div></div>
+          <div class="contact-info-item"><div class="contact-info-icon"><i class="fas fa-clock"></i></div><div><h4>Working Hours</h4><p>Mon — Sat: 9:00 AM — 8:00 PM<br>Sunday: By Appointment Only</p></div></div>
+        </div>
+        <div class="contact-socials">
+          <a href="#" class="contact-social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="contact-social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="contact-social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="contact-social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="contact-map" data-aos="fade-left">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d241317.116395914!2d72.74109995!3d19.0821978!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c6306644edc1%3A0x5da4ed8f8d648c69!2sMumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Glamour Studio Location"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-brand-name">Glamour <span>Studio</span></div>
+        <p>Where Beauty Meets Art. Premium bridal makeup, beauty courses, and luxury services in Mumbai.</p>
+        <div class="footer-socials">
+          <a href="#" class="footer-social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="footer-social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="footer-social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="footer-social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="#about">About Us</a></li><li><a href="#services">Services</a></li><li><a href="#portfolio">Portfolio</a></li><li><a href="#academy">Academy</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Services</h4><ul><li><a href="#services">Bridal Makeup</a></li><li><a href="#services">Party Makeup</a></li><li><a href="#mehendi">Mehendi Design</a></li><li><a href="#hairstyling">Hair Styling</a></li><li><a href="#draping">Saree Draping</a></li></ul></div>
+      <div class="footer-col"><h4>Courses</h4><ul><li><a href="#academy">Basic Makeup</a></li><li><a href="#academy">Professional Makeup</a></li><li><a href="#academy">Bridal Specialist</a></li><li><a href="#academy">Complete Diploma</a></li><li><a href="#application">Apply Now</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2026 Glamour Studio. All rights reserved. Crafted with <i class="fas fa-heart" style="color:var(--rose-gold);"></i> for beauty lovers.</p></div>
+  </div>
+</footer>
+
+<!-- ===== FLOATING CTA ===== -->
+<div class="floating-cta">
+  <a href="https://wa.me/919876543210" class="floating-btn whatsapp" aria-label="WhatsApp" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i></a>
+  <a href="#application" class="floating-btn book-now" aria-label="Book Now"><i class="fas fa-calendar-check"></i></a>
+</div>
+
+<!-- ===== TOAST ===== -->
+<div class="toast" id="toast"><i class="fas fa-check-circle"></i> <span>Application submitted successfully! We'll contact you soon.</span></div>
+
+<!-- ===== SCRIPTS ===== -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
